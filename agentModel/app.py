@@ -127,7 +127,7 @@ def summariser(message_history, call_sid):
     print(f"DEBUG: Starting summarization for call {call_sid}", flush=True)
     
     try:
-        gclient = Groq(api_key=__import__("os").environ.get("GROQ_API_KEY", ""))
+        gclient = Groq(api_key=Config.GROQ_API_KEY)
         
         # Format the conversation history as a string
         conversation_text = ""
